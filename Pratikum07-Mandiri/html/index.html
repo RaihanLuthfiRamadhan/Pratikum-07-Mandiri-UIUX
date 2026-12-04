@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum Peniliain Mahasiswa</title>
+    <link rel="stylesheet" href="/css/form.css">
+</head>
+<body>
+    <main>
+        <h1 class="form-title">FORM PENILAIAN MAHASISWA</h1>
+        <h2 class="sub">Masukkan nama dan nilai (0–100), lalu proses.</h2>
+
+        <label for="nama">Nama mahasiswa: </label>
+        <input type="text" id="nama" placeholder="(Namamu)" autocomplete="off"><br>
+
+        <label for="nilai">Nilai: </label>
+        <input type="number" id="nilai" placeholder="(Nilaimu)" step="any"><br>
+
+        <button type="button" id="btnProses" onclick="prosesForm()">Proses Nilai</button>
+        <div id="hasil" role="status" aria-live="polite"></div>
+    </main>
+    <script src="/js/form.js"></script>
+</body>
+</html>
